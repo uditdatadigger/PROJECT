@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Defence Batch 2025</title>
+</head>
+
+     <h1>Master Your Skills In HTML  with Our 6-Lecture Course</h1>
+    <h2>☠️Defence Batch 2025☠️</h2>
+    <hr>
+    <div>
+        <ul>
+            <li> <a href="./Courese html.html">Home Page</a></li>
+            <li> <a href="./Lecture1.html">Lecture 1</a></li>
+            <li> <a href="./Lecture2,3.html">Lecture 2</a></li>
+            <li> <a href="./Lecture2,3.html">Lecture 3</a></li>
+            <li> <a href="./Lecture4.html">Lecture 4</a></li>
+            <li> <a href="./Lecture5.html">Lecture 5</a></li>
+            <li> <a href="./Lecture6.html">Lecture 6</a></li>
+        </ul>
+    </div>
+    <hr>
+
+    <h2>Introduction To Web Development</h2>
+    <h3> By @Rohit Negi Sir</h3>
+    <h2>Lecture 1</h2>
+    <iframe src="https://youtube.com/embed/1pcikNlDB-4?si=E3Oath8vo5vIhmc2" allowfullscreen></iframe>
+    <hr>
+
+    <h2>How Does Internet Work</h2>
+    <h3> Principle 1: The Need to Share Information</h3>
+    <p>The most fundamental truth is that we have information on one computer (Computer A) and we want it to be on another computer (Computer B). These computers are not in the same room.
+
+    How do we solve this? The simplest, most primitive way is to physically carry the information (e.g., on a USB stick). This works, but it's slow and doesn't scale. We need a direct, electronic connection.
+
+    So, we run a cable (like an ethernet cable or a fiber optic line) between Computer A and Computer B. We can now send electrical signals or pulses of light down this cable. We can agree on a simple code: a high-voltage signal means "1," and a low-voltage signal means "0."
+
+    We have just created the most basic form of a network: a direct link. We can now send bits (1s and 0s) between two computers.</p>
+    <img src="./images/Information-Sharing-Flowchart.jpg" alt="Information">
+
+    <h3> Principle 2: The Problem of Scale</h3>
+    <p>This works for two computers. But what if we have three computers (A, B, and C) and they all need to talk to each other? We would need a cable from A to B, from B to C, and from A to C. For four computers, we'd need six cables. For 100 computers, we'd need 4,950 cables.
+
+    This is a failure of scale. Connecting every machine to every other machine directly is physically impossible.
+
+    The logical solution is to have a central device. Every computer connects to this one central point (let's call it a Switch). When Computer A wants to talk to Computer C, it sends the message to the switch, and the switch forwards it only to Computer C.
+
+    We have just invented aLocal Network. A group of computers in close proximity (like an office or a home) can now communicate efficiently.</p>
+    
+    <h3>Principle 3: The Problem of Connecting Networks</h3>
+    <p>Now, our office has a local network. Another office across town also has its own local network. How does a computer on our network talk to a computer on their network?
+
+    We face the same scaling problem. We can't run a wire from every computer in our office to every computer in theirs.
+
+    The logical solution is to connect the networks themselves. We need a special, dedicated computer that is connected to our network and also connected to their network. Its only job is to pass messages, or "route" traffic, from one network to the other. Let's call this device a Router .
+
+    Now, if we want to connect to a third network, we just connect our router to their router. Suddenly, we can build a massive, sprawling web by connecting networks to other networks.
+
+    This is the fundamental truth of the Internet. The Internet is a "network of networks." It is not one giant cloud; it is millions of private and public local networks all connected by these special routing devices.</p>
+
+    <h3>Principle 4: The Problem of Finding Anyone (Addressing)</h3>
+    <p>We have built a global web of interconnected networks. If I'm on my computer in my office, how do I send a message to a specific server in another country? There are millions of computers. I need a unique address for every single device.
+
+    This gives rise to the need for a universal addressing system. Just like the postal service needs a unique street address for every house in the world, our network of networks needs a unique address for every connected device.
+
+    This is the reason the IP Address (Internet Protocol Address) exists. It's a unique label (e.g.,142.250.184.142) assigned to each device. When a router sees a message, it looks at the destination IP address and says, "Based on this address, I don't need to send it to the network on my left; I need to send it to the network on my right to get it one step closer to its final destination." Routers don't know the full path; they just know the next best "hop" to send the message on.</p>
+
+    <h3>Principle 5: The Problem of Reliability and Fairness</h3>
+    <p>If I want to send a large file, like a 1-hour video, it is a huge stream of data. If I try to send it all at once:</p>
+
+    <ol>
+        <li>I would completely monopolize the connection, and no one else could send anything until my video was done.</li>
+        <li>If even a single bit of information gets corrupted during the transfer, the entire file is ruined, and I have to start over from the beginning.</li>
+    </ol>
+    <p>This is inefficient and unreliable. The logical solution is to break the large file into many thousands of small, numbered pieces. Let's call them Packets.</p>
+    <p>Each packet is like a tiny envelope. It contains:</p>
+
+    <ul>
+        <li>A small piece of the data (a "payload").</li>
+        <li>The destination IP address (where it's going).</li>
+        <li>The sender's IP address (so they can reply).</li>
+        <li>A number, so the receiving computer knows how to reassemble them in the correct order ("Packet 1 of 5,000," "Packet 2 of 5,000," etc.).</li>
+    </ul>
+    <p>These packets can travel independently across the internet, sometimes even taking different routes. The receiving computer gathers all the packets, checks if any are missing (and requests them again if they are), and reassembles them in the correct order to recreate the original file.</p>
+    <p>This system of rules for addressing, breaking down, sending, and reassembling data is called a Protocol. The main one used on the internet is TCP/IP (Transmission Control Protocol / Internet Protocol).</p>
+
+    <h3>Summary from First Principles</h3>
+    <p>So, the internet isn't magic. It's a series of logical solutions to a series of fundamental problems:</p>
+    <ol>
+        <li>Problem: Share data between two computers.Solution:A direct physical link.</li>
+        <li>Problem: Connect many computers efficiently.Solution: A local network with a central switch.</li>
+        <li>Problem: Connect many networks efficiently.Solution: An internetwork connected by routers.</li>
+        <li>Problem: Find a specific computer in this massive web.Solution: A universal IP Address for every device.</li>
+        <li>Problem: Send data reliably and fairly without errors. Solution: A set of rules (TCP/IP) to break data into small, addressed packets that can be reassembled.</li>
+    </ol>
+     
+     <tr><td ><li> <a href="./lecture1next.html">Next Page</a></li></td></tr>
+</body>
+<hr>
+  <table>
+    <tr>
+        <td colspan="2"><a href="./Courese html.html">Home Page</a></td>
+        <td>||</td>
+        <td colspan="2"><a href="./Lecture1.html">Lecture1</a></td>
+        <td>||</td>
+        <td colspan="2"><a href="./Lecture2,3.html">Lecture 2</a></td>
+        <td>||</td>
+        <td colspan="2"><a href="./Lecture2,3.html">Lecture 3</a></td>
+        <td>||</td>
+        <td colspan="2"><a href="./Lecture4.html">Lecture 4</a></td>
+        <td>||</td>
+        <td colspan="2"><a href="./Lecture5.html">Lecture 5</a></td>
+        <td>||</td>
+        <td colspan="2"><a href="./Lecture6.html">Lecture 6</a></td>
+        <td>||</td>
+    </tr>
+</table>
+<HR></HR>
+
+<footer>THE MORE YOU LEARN, THE MORE YOU EARN.</footer>
+</html>
